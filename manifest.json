@@ -1,7 +1,7 @@
 {
   "baseUrl": "https://cdn.jsdelivr.net/gh/1newsimplestudio-maker/rehberim-kuran-audio@main",
   "voice": "Charon (Gemini 3.8 Flash TTS)",
-  "totalClips": 106,
+  "totalClips": 114,
   "surahs": {
     "1": [
       1,
@@ -55,9 +55,17 @@
       43,
       44,
       45,
+      46,
       47,
       48,
+      49,
       50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
       61,
       62,
       63,
